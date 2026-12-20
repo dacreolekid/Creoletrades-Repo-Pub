@@ -91,6 +91,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://creoletrades.com/blog/the-200-cloud-higher-timeframe-bias</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 
   <url>
     <loc>https://creoletrades.com/join</loc>
@@ -106,4 +112,16 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://creoletrades.com/privacy</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://creoletrades.com/terms</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>

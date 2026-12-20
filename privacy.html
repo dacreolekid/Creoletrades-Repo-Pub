@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | CreoleTrades</title>
+  <meta name="description" content="What CreoleTrades collects across creoletrades.com, The Trading Roux, The Weekly STACK, coaching, and our social publishing tools, and what we do with it." />
+  <meta name="author" content="CreoleTrades" />
+  <meta property="og:title" content="Privacy Policy | CreoleTrades" />
+  <meta property="og:description" content="What CreoleTrades collects across creoletrades.com, The Trading Roux, The Weekly STACK, coaching, and our social publishing tools, and what we do with it." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://creoletrades.com/privacy" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --night: #050911; --cypress: #0D1526; --spice: #C9A84C;
+      --spice-lite: #E2BC6B; --firefly: #F0D080; --moss: #3D5278;
+      --moss-lite: #6B84AA; --parchment: #EEF2FF; --iron: #0F1A2E;
+      --border: rgba(201,168,76,0.25); --border-dim: rgba(201,168,76,0.08);
+      --text: #C8D4E8; --muted: #5A7099;
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--night); color: var(--text); font-family: 'Lora', Georgia, serif; font-size: 1.05rem; line-height: 1.85; }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(5,9,17,0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-dim); padding: 0 5vw; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 700; color: var(--parchment); text-decoration: none; }
+    .nav-logo span { color: var(--spice); font-style: italic; }
+    .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+    .nav-links a { font-style: italic; font-size: 0.8rem; color: var(--muted); text-decoration: none; transition: color 0.3s; }
+    .nav-links a:hover { color: var(--spice); }
+    .article-wrap { max-width: 720px; margin: 0 auto; padding: 100px 5vw 6rem; }
+    .thumbnail-wrap { position: relative; margin-bottom: 2.5rem; border: 1px solid var(--border-dim); overflow: hidden; aspect-ratio: 16 / 7; background: var(--iron); }
+    .thumbnail-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity 0.6s ease; }
+    .thumbnail-wrap img.loaded { opacity: 1; }
+    .thumbnail-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-style: italic; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.1em; pointer-events: none; }
+    .article-eyebrow { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+    .tag { font-style: italic; font-size: 0.68rem; color: var(--spice); letter-spacing: 0.15em; text-transform: uppercase; border: 1px solid var(--border); padding: 0.2rem 0.65rem; }
+    .tag-secondary { font-style: italic; font-size: 0.68rem; color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; }
+    .article-kicker { font-family: 'Playfair Display', serif; font-size: clamp(0.95rem, 2vw, 1.1rem); font-style: italic; color: var(--moss-lite); margin-bottom: 0.5rem; display: block; }
+    .article-title { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; color: var(--parchment); line-height: 1.15; margin-bottom: 1rem; }
+    .article-title em { color: var(--spice); font-style: italic; }
+    .article-dek { font-size: 1.05rem; color: var(--text); line-height: 1.7; margin-bottom: 2rem; border-left: 2px solid var(--spice); padding-left: 1.25rem; }
+    .article-meta { display: flex; align-items: center; gap: 1.25rem; font-style: italic; font-size: 0.75rem; color: var(--muted); border-top: 1px solid var(--border-dim); border-bottom: 1px solid var(--border-dim); padding: 0.75rem 0; margin-bottom: 2.5rem; flex-wrap: wrap; }
+    .article-body p { margin-bottom: 1.5rem; color: var(--text); }
+    .article-body h2 { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--parchment); margin: 2.5rem 0 1rem; line-height: 1.2; }
+    .article-body h3 { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 600; color: var(--spice-lite); margin: 2rem 0 0.75rem; }
+    .article-body strong { color: var(--parchment); font-weight: 700; }
+    .article-body em { color: var(--spice-lite); font-style: italic; }
+    .article-body a { color: var(--spice); text-decoration: none; border-bottom: 1px solid var(--border); transition: color 0.3s; }
+    .article-body a:hover { color: var(--spice-lite); }
+    .article-divider { border: none; border-top: 1px solid var(--border-dim); margin: 2.5rem 0; }
+    blockquote { border-left: 3px solid var(--spice); padding: 0.75rem 0 0.75rem 1.5rem; margin: 2rem 0; font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem; color: var(--parchment); line-height: 1.5; }
+    .callout { background: var(--iron); border: 1px solid var(--border-dim); border-left: 3px solid var(--spice); padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem; font-size: 0.9rem; }
+    .callout strong { color: var(--parchment); display: block; margin-bottom: 0.4rem; font-family: 'Playfair Display', serif; }
+    .callout ul { list-style: none; padding: 0; margin: 0; }
+    .callout ul li { padding: 0.35rem 0; color: var(--text); position: relative; padding-left: 1.25rem; }
+    .callout ul li::before { content: '\2192'; position: absolute; left: 0; color: var(--spice); }
+    .article-cta { background: var(--iron); border: 1px solid var(--border); padding: 2rem; margin: 3rem 0; text-align: center; }
+    .article-cta .eyebrow { font-style: italic; font-size: 0.68rem; color: var(--spice); letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 0.75rem; }
+    .article-cta h3 { font-family: 'Playfair Display', serif; font-size: 1.25rem; color: var(--parchment); margin-bottom: 0.75rem; }
+    .article-cta p { font-style: italic; font-size: 0.85rem; color: var(--muted); margin-bottom: 1.25rem; }
+    .cta-buttons { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
+    .btn-spice { display: inline-block; background: var(--spice); color: var(--night); font-family: 'Lora', serif; font-weight: 700; font-size: 0.82rem; padding: 0.7rem 1.5rem; text-decoration: none; transition: background 0.3s; }
+    .btn-spice:hover { background: var(--spice-lite); }
+    .btn-outline { display: inline-block; background: transparent; border: 1px solid var(--border); color: var(--text); font-family: 'Lora', serif; font-style: italic; font-size: 0.82rem; padding: 0.7rem 1.5rem; text-decoration: none; transition: border-color 0.3s, color 0.3s; }
+    .btn-outline:hover { border-color: var(--spice); color: var(--spice); }
+    .disclaimer { font-style: italic; font-size: 0.78rem; color: var(--muted); margin-top: 1.5rem; }
+    .article-footer { border-top: 1px solid var(--border-dim); padding-top: 2rem; margin-top: 3rem; }
+    .author-block { display: flex; align-items: flex-start; gap: 1.25rem; }
+    .author-icon { width: 48px; height: 48px; background: var(--iron); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0; }
+    .author-name { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; color: var(--parchment); margin-bottom: 0.25rem; }
+    .author-bio { font-style: italic; font-size: 0.8rem; color: var(--muted); }
+    .back-link { display: inline-flex; align-items: center; gap: 0.4rem; font-style: italic; font-size: 0.8rem; color: var(--muted); text-decoration: none; margin-top: 2rem; transition: color 0.3s; }
+    .back-link:hover { color: var(--spice); }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="https://creoletrades.com">&#9884; Creole <span>Trades</span></a>
+    <ul class="nav-links">
+      <li><a href="https://creoletrades.com/#products">Community</a></li>
+      <li><a href="https://creoletrades.com/blog">Blog</a></li>
+      <li><a href="https://creoletrades.com/#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <article class="article-wrap">
+
+    <div class="article-eyebrow">
+      <span class="tag">Legal</span>
+      <span class="tag-secondary">&#9884; CreoleTrades &middot; The Trading Roux</span>
+    </div>
+
+    <h1 class="article-title">Privacy <em>Policy</em></h1>
+
+    <p class="article-dek">What we collect, why we collect it, who handles it, and how to ask us to show, correct, or delete it.</p>
+
+    <div class="article-meta">
+      <span>&#128197; Last updated December 20, 2026</span>
+      <span><a href="/terms" style="color:var(--spice);text-decoration:none;">Terms of Service &rarr;</a></span>
+    </div>
+
+    <div class="article-body">
+
+      <p>This policy explains what information CreoleTrades collects, why we collect it, and what we do with it. CreoleTrades runs creoletrades.com, The Trading Roux Discord community, The Weekly STACK newsletter, our coaching sessions and courses, and our social media accounts.</p>
+
+      <p>We keep this plain on purpose. If something here doesn't answer your question, ask us.</p>
+
+      <div class="callout">
+        <strong>The Short Version</strong>
+        <ul>
+          <li>We collect only what we need to run the community, teach, and get back to you.</li>
+          <li>We don't sell your information, and we don't run ads, analytics, or tracking pixels on this site.</li>
+          <li>Payments are handled by Stripe, MEE6 and TradingView. We never see your full card number.</li>
+          <li>You can ask us to show, correct, or delete what we hold about you at any time.</li>
+        </ul>
+      </div>
+
+      <h2>What we collect, and where it comes from</h2>
+
+      <h3>When you sign up for The Weekly STACK</h3>
+      <p>Your first name, your email address, and which signup form you used. Signups are handled by Beehiiv, our newsletter provider. We use this to send you the newsletter, and every issue has an unsubscribe link.</p>
+
+      <h3>When you use the contact form</h3>
+      <p>Your name, your email address, the topic you pick, and your message. The form is handled by Formspree and delivered to our inbox. We use it only to answer you.</p>
+
+      <h3>When you join a paid tier or buy something</h3>
+      <p><strong>Paid Discord tiers</strong> are managed by MEE6, which gives you your role in The Trading Roux. We see your Discord username, which tier you're on, and whether your subscription is active.</p>
+      <p><strong>Courses, coaching, and other purchases</strong> on this site are paid through Stripe. Stripe collects your payment details. We receive your name, your email address, what you bought, the amount, and the payment status. We never see or store your full card number.</p>
+      <p><strong>Indicator subscriptions</strong> sold through TradingView are billed by TradingView. We see your TradingView username so we can give you access.</p>
+
+      <h3>When you book coaching</h3>
+      <p>Sessions are booked through Calendly. Calendly collects your name, your email address, the time you pick, and anything you type into the booking form. After a coaching purchase, we email you your booking link.</p>
+
+      <h3>Our member records</h3>
+      <p>To look after members, we keep a private member record on our own computer. It isn't a website, and it isn't something anyone can sign in to. It's filled in from Stripe and Calendly, and it can hold your name, email address, Discord username, tier, billing period and status, signup, renewal and cancellation dates, whether a payment failed, your coaching bookings, and notes we write so we remember where you are in your training.</p>
+      <p>We use it to welcome new members, check in on you, give you a heads-up before a renewal, and catch billing problems early.</p>
+
+      <h3>When you visit the site</h3>
+      <p>creoletrades.com is hosted by Netlify and protected by Cloudflare. Like any website, these providers process basic technical information, such as your IP address, your browser type, and the pages you request, so they can deliver the site and keep it secure.</p>
+      <p>We don't run analytics, advertising, or tracking pixels on this site. Some pages load fonts from Google Fonts and videos from YouTube, and those services receive your IP address when they load.</p>
+
+      <h2>Our social media publishing tools</h2>
+      <p>We publish our own posts to our own accounts on X, Facebook, Instagram, Threads, and TikTok. We use tools we built for that job, connected through the official access each platform provides.</p>
+
+      <div class="callout">
+        <strong>What these tools do, and what they don't</strong>
+        <ul>
+          <li>They connect only to accounts that belong to CreoleTrades.</li>
+          <li>They use that access to publish our own posts, videos, and captions to those accounts.</li>
+          <li>They receive the basic profile information of our own connected account, and the access keys each platform issues, which we store securely on our own computer.</li>
+          <li>They don't collect, store, or analyze information about the people who see, follow, like, or comment on our posts.</li>
+        </ul>
+      </div>
+
+      <p>If you interact with us on a social platform, that platform's own privacy policy covers what it collects about you.</p>
+
+      <h2>How we use your information</h2>
+      <p>We use it to give you access to what you joined or paid for, to send the newsletter you signed up for, to answer your messages and schedule your coaching, to handle billing, renewals, and refunds, and to keep the site and the community secure.</p>
+      <p>We don't sell, rent, or trade your personal information, and we don't share it with anyone for their own marketing.</p>
+
+      <h2>Who else handles your information</h2>
+      <p>We rely on these service providers, and each one follows its own privacy policy: Beehiiv (newsletter), Formspree (contact form), Stripe (payments), MEE6 (Discord tiers), Discord (the community), Calendly (coaching bookings), Google (the email we send you, Google Fonts, and YouTube videos), TradingView (indicator subscriptions), Netlify (hosting), Cloudflare (security and delivery), and X, Meta (Facebook and Instagram), Threads, and TikTok (our social posting).</p>
+      <p>We may also share information if the law requires it, or to protect our rights or the safety of our members.</p>
+
+      <h2>Affiliate links</h2>
+      <p>Some links on this site are affiliate links, including links to Wolf Chart 2.1. If you buy through one, we may earn a commission at no extra cost to you. The company you buy from handles your purchase under its own privacy policy.</p>
+
+      <h2>Cookies</h2>
+      <p>This site doesn't set any cookies of its own. It saves one small note in your browser for your current visit, so the newsletter pop-up doesn't keep coming back after you close it. That note clears when you close the tab.</p>
+      <p>Services we embed or link to, such as YouTube, Stripe, and Calendly, may set their own cookies when you use them.</p>
+
+      <h2>How long we keep it</h2>
+      <p>Newsletter details stay until you unsubscribe. Contact messages stay as long as we need them to answer you and keep a record of the conversation. Member and billing records stay while you're a member, and afterward as long as we need them for billing, tax, and legal records.</p>
+      <p>You can ask us to delete your information sooner, and we will, unless the law requires us to keep a particular record.</p>
+
+      <h2>Your choices</h2>
+      <p>You can ask us to show you what we hold about you, correct anything that's wrong, delete your information, or stop emailing you. You can also unsubscribe from the newsletter at any time using the link in any issue.</p>
+      <p>To ask, reach us through the <a href="/#contact">contact form</a> or in The Trading Roux Discord. We'll take care of it and let you know when it's done.</p>
+
+      <h2>Age</h2>
+      <p>Our content is trading education intended for adults. We don't knowingly collect information from anyone under 18. If you think someone under 18 has given us their information, contact us and we'll delete it.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If we change this policy, we'll update the date at the top of this page. If the change is significant, we'll let members know in The Trading Roux.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about your privacy? Reach us through the <a href="/#contact">contact form</a> on creoletrades.com.</p>
+    </div>
+
+    <footer class="article-footer">
+      <p class="disclaimer">Not financial advice. Educational content only. Trading involves risk, including the risk of loss.</p>
+      <p class="disclaimer"><a href="/privacy" style="color:var(--muted);">Privacy Policy</a> &middot; <a href="/terms" style="color:var(--muted);">Terms of Service</a></p>
+      <a href="https://creoletrades.com" class="back-link">&larr; Back to CreoleTrades</a>
+    </footer>
+
+  </article>
+
+</body>
+</html>
